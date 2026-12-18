@@ -1,0 +1,11 @@
+{
+  "scenario": "Consciousness and Machines Explainer — fictional demo (2026-12-18)",
+  "values": {
+    "behavior": 4,
+    "self_report": 3,
+    "architecture": 2,
+    "learning": 3,
+    "embodiment": 1,
+    "mimicry_risk": 5
+  }
+}
