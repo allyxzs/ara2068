@@ -1,5 +1,5 @@
 package main
-import ("bytes";"encoding/json";"net/http";"net/http/httptest";"strings";"testing")
+import ("bytes";"encoding/json";"net/http/httptest";"strings";"testing")
 func TestHealth(t *testing.T){rec:=httptest.NewRecorder(); handler().ServeHTTP(rec,httptest.NewRequest("GET","/api/health",nil))
  if !strings.Contains(rec.Body.String(),`{"ok":true,"agente":"ara2068","porta":20680}`){t.Fatal(rec.Body.String())}}
 func TestDemoAPI(t *testing.T){rec:=httptest.NewRecorder(); handler().ServeHTTP(rec,httptest.NewRequest("GET","/api/demo",nil)); var r Result; json.Unmarshal(rec.Body.Bytes(),&r); if r.Score!=40.0{t.Fatal(r)}}
